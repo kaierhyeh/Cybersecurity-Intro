@@ -100,7 +100,7 @@ Spacelift 把 state 管理、執行 plan、暫停並呈現 Diff 給人類審閱�
 
 這頁把這項限制完整說清楚，其他頁面都會連回這裡：
 
-**Push policies 屬於 Spacelift 的付費功能。** 在免費方案上，這項效果只能達成一半：Spacelift 內建就會忽略超出 stack `project root` 與 `project globs` 範圍的改動，把這些路徑收緊（該 stack 目錄加上 `modules/**`、`scripts/spacelift/**` 與 `.spacelift/**`）就能擋掉純文件 PR 觸發執行；但只要 PR 改到了 stack 程式碼，免費方案下仍會啟動一個因缺憑證而失敗的 proposed run。這是免費方案的真實限制，我們選擇誠實寫下而非隱瞞（設定步驟見 [機密操作手冊第 9 節](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/spacelift-secrets.md#9-the-push-policy)（英文），促成這項改動的紅燈故事見 [踩坑與經驗教訓第 10 則](Lessons-Learned.md#10-a-red-check-from-a-run-that-could-never-pass)）。
+**Push policies 屬於 Spacelift 的付費功能。** 在免費方案上，這項效果只能達成一半：Spacelift 內建就會忽略超出 stack `project root` 與 `project globs` 範圍的改動，把這些路徑收緊（該 stack 目錄加上 `modules/**`、`scripts/spacelift/**` 與 `.spacelift/**`）就能擋掉純文件 PR 觸發執行；但只要 PR 改到了 stack 程式碼，免費方案下仍會啟動一個因缺憑證而失敗的 proposed run。這是免費方案的真實限制，我們選擇誠實寫下而非隱瞞（設定步驟見 [機密操作手冊第 9 節](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/blob/main/docs/spacelift-secrets.md#9-the-push-policy)（英文），促成這項改動的紅燈故事見 [踩坑與經驗教訓第 10 則](Lessons-Learned.md#10-一顆永遠不可能變綠的紅燈)）。
 
 ### Plan policy：禁止在 Plan 中開公網連接埠
 
