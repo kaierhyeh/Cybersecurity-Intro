@@ -1,10 +1,13 @@
-# Core Path 核心路徑（繁體中文導覽）
+# Cybersecurity Intro：雲端安全與零信任核心路徑（繁體中文）
 
-本分支為開源雲端安全與零信任教學專案 [ChiefGyk3D/Clouds-Against-Humanity](https://github.com/ChiefGyk3D/Clouds-Against-Humanity) 中 **Core Path（核心路徑，共 21 篇）** 的繁體中文翻譯版（譯本位於 [`docs/wiki-zh/`](docs/wiki-zh/)，保留英文關鍵字與技術指令；原版英文 Wiki 完整保留於 [`docs/wiki/`](docs/wiki/)）。
+本儲存庫為開源雲端安全、零信任架構（Zero Trust）與 DevSecOps 教學專案 [ChiefGyk3D/Clouds-Against-Humanity](https://github.com/ChiefGyk3D/Clouds-Against-Humanity) 中 **Core Path（核心路徑，共 21 篇）** 的繁體中文翻譯學習版（保留英文關鍵字與技術指令）。
 
-- **授權聲明**：原專案採 **Apache License 2.0** 授權（見 [`LICENSE`](LICENSE) 與 `NOTICE`），本專案為其衍生繁體中文翻譯版本。
+- **分支與目錄結構**：
+  - `zh-tw-core-path`（預設閱讀分支）：繁體中文譯本位於 [`docs/wiki-zh/`](docs/wiki-zh/)，原版英文 Wiki 完整保留於 [`docs/wiki/`](docs/wiki/)。
+  - `main` 分支：維持原版英文狀態，方便隨時透過 GitHub Sync fork 與上游同步而不產生衝突。
+- **圖表與連結說明**：文章中 22 張架構與流程圖皆已直接渲染為**繁體中文 Mermaid 圖表**，原版英文 PNG 折疊收納於各圖下方供對照；核心路徑 21 篇彼此之間的連結皆留在中文版，延伸主題則標註「（英文）」並連往 [`docs/wiki/`](docs/wiki/) 原文。
 - **專有名詞對照**：閱讀前建議先瀏覽 [核心路徑專有名詞對照表（Glossary）](docs/wiki-zh/Glossary-Core-Path.md)；原版完整英文術語表見 [英文 Glossary](docs/wiki/Glossary.md)。
-- **連結說明**：核心路徑 21 篇彼此之間的連結皆會留在中文版；指向核心路徑以外延伸頁面的連結會標註「（英文）」並連往 `docs/wiki/` 原文，確保零斷鏈。
+- **授權聲明**：原專案採 **Apache License 2.0** 授權（見 [`LICENSE`](LICENSE) 與 [`NOTICE`](NOTICE)），本儲存庫為其衍生繁體中文翻譯版本。
 
 ---
 
