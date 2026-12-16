@@ -100,6 +100,6 @@
 
 ## 接下來往哪裡走？
 
-你現在已經具備閱讀其餘 Wiki 所需的所有詞彙了。請接著繼續核心路徑（對照 [核心路徑繁中導覽](README.md) 或 [英文閱讀順序](../wiki/Reading-Order.md)）：下一篇 [架構概覽](Architecture-Overview.md) 讀起來會像在看你已經懂的東西，再下一篇 [為什麼選 ZTNA 而非 VPN](Why-ZTNA-Not-a-VPN.md) 也會變成你可以自行評斷的論點，而不只是照單全收的立場。如果想體驗新人進公司第一週會遇到的實務流程（工單、變更紀錄、操作手冊、檢討報告與存取申請），可看 [在公司裡工作](../wiki/Working-in-a-Company-Tickets-Change-On-Call-and-Documentation.md)（英文）。遇到不熟的詞隨時查 [核心路徑術語表](Glossary-Core-Path.md) 或 [完整英文 Glossary](../wiki/Glossary.md)；如果發現哪一頁還是假設太多背景知識，那就是一個等著你送出的 Pull Request（方法見 [Git、GitHub 與 Pull Requests](Git-GitHub-and-Pull-Requests.md)）。
+你現在已經具備閱讀其餘 Wiki 所需的所有詞彙了。請接著繼續核心路徑（對照 [核心路徑繁中導覽](../../README.md) 或 [英文閱讀順序](../wiki/Reading-Order.md)）：下一篇 [架構概覽](Architecture-Overview.md) 讀起來會像在看你已經懂的東西，再下一篇 [為什麼選 ZTNA 而非 VPN](Why-ZTNA-Not-a-VPN.md) 也會變成你可以自行評斷的論點，而不只是照單全收的立場。如果想體驗新人進公司第一週會遇到的實務流程（工單、變更紀錄、操作手冊、檢討報告與存取申請），可看 [在公司裡工作](../wiki/Working-in-a-Company-Tickets-Change-On-Call-and-Documentation.md)（英文）。遇到不熟的詞隨時查 [核心路徑術語表](Glossary-Core-Path.md) 或 [完整英文 Glossary](../wiki/Glossary.md)；如果發現哪一頁還是假設太多背景知識，那就是一個等著你送出的 Pull Request（方法見 [Git、GitHub 與 Pull Requests](Git-GitHub-and-Pull-Requests.md)）。
 
 下一篇：[架構概覽](Architecture-Overview.md)。

@@ -112,4 +112,4 @@ Stage 2 已於 2026-10-30 獲核准維持 \$30 上限（雲端新增費用 \$0�
 ---
 
 🎉 **核心路徑（Core Path）到此全部結束！**
-你可以回到 [核心路徑繁中導覽](README.md) 複習各階段檢查點，或到原版 [英文 Reading Order](../wiki/Reading-Order.md) 挑選下一條進階主線：親手建置（Build it yourself）、深入設計（Understand the design）、資安與威脅建模（Security and threat modeling）、偵測與監控（Detection and monitoring），或多雲實務（Other clouds）。
+你可以回到 [核心路徑繁中導覽](../../README.md) 複習各階段檢查點，或到原版 [英文 Reading Order](../wiki/Reading-Order.md) 挑選下一條進階主線：親手建置（Build it yourself）、深入設計（Understand the design）、資安與威脅建模（Security and threat modeling）、偵測與監控（Detection and monitoring），或多雲實務（Other clouds）。

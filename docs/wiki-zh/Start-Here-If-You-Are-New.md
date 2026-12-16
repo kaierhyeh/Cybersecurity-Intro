@@ -53,7 +53,7 @@ Wiki 的其餘部分是寫給已經熟悉這些詞彙的讀者。那些內容依
 | 7 | [雲端計費如何運作](How-Money-Works-in-the-Cloud.md) | 哪些要錢、哪些免費、帳單為什麼會失控，以及本專案如何把帳單變成一個可審查的數字 |
 | 8 | [企業工程習慣](Enterprise-Engineering-Habits.md) | 為什麼這個小型實驗室要採用看似「殺雞用牛刀」的做法，以及其中哪些習慣值得帶回自己的環境 |
 
-讀完第 8 步後，請接著走核心路徑的後半段（可對照 [核心路徑繁中導覽](README.md) 或 [英文閱讀順序](../wiki/Reading-Order.md)，第 10 步是 [架構概覽](Architecture-Overview.md)，到那時候你就會完全看得懂）；遇到不懂的詞，隨時可以查閱 [核心路徑術語表](Glossary-Core-Path.md) 或 [完整英文 Glossary](../wiki/Glossary.md)。
+讀完第 8 步後，請接著走核心路徑的後半段（可對照 [核心路徑繁中導覽](../../README.md) 或 [英文閱讀順序](../wiki/Reading-Order.md)，第 10 步是 [架構概覽](Architecture-Overview.md)，到那時候你就會完全看得懂）；遇到不懂的詞，隨時可以查閱 [核心路徑術語表](Glossary-Core-Path.md) 或 [完整英文 Glossary](../wiki/Glossary.md)。
 
 ## 跟著實作的三種投入程度
 
@@ -89,4 +89,4 @@ Wiki 的其餘部分是寫給已經熟悉這些詞彙的讀者。那些內容依
 
 如果這裡有任何錯誤、令人困惑的地方，或在你的電腦上跑不起來，歡迎告訴我：[如何回饋與開 Issue](../wiki/Give-Feedback-and-Open-an-Issue.md)（英文）有詳細教學，而且完全免費。
 
-下一篇：[什麼是雲端](What-Is-the-Cloud.md)（第一篇入門導讀）。完整中文核心路徑見 [Core Path 繁中導覽](README.md)，所有英文路徑與主題分類見 [Reading Order](../wiki/Reading-Order.md) 與 [Contents](../wiki/Contents.md)。
+下一篇：[什麼是雲端](What-Is-the-Cloud.md)（第一篇入門導讀）。完整中文核心路徑見 [Core Path 繁中導覽](../../README.md)，所有英文路徑與主題分類見 [Reading Order](../wiki/Reading-Order.md) 與 [Contents](../wiki/Contents.md)。
