@@ -66,11 +66,6 @@ IP 位址把封包送到正確的「機器」，而**連接埠（Port）**把封
 
 ## 零條入站規則的機器，怎麼還能正常運作？
 
-![圖示：零入站規則的機器如何運作——外部掃描器封包全被丟棄，Droplet 主動對外連線至 Twingate，使用者也對外連線至 Twingate 並沿著 Droplet 開啟的連線進入](../wiki/images/networking-basics-for-this-project-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     inet["掃描器、機器人、<br/>網際網路上的所有人"]:::ext
@@ -89,6 +84,11 @@ flowchart LR
     classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：零入站規則的機器如何運作——外部掃描器封包全被丟棄，Droplet 主動對外連線至 Twingate，使用者也對外連線至 Twingate 並沿著 Droplet 開啟的連線進入](../wiki/images/networking-basics-for-this-project-diagram-1.png)
 
 </details>
 

@@ -22,11 +22,6 @@
 
 ## 信任邊界（Trust boundaries）
 
-![圖示：信任邊界——分為不可信區域（網際網路、外部 Fork 與 PR）、受信任第三方控制平面（GitHub/Spacelift/Doppler/Twingate/DigitalOcean）、供應鏈（鎖定 Actions/CLI/套件庫）與操作者掌控區域（筆電與 Connector Droplets），並標出 B1、B3、B7、B8 四條關鍵邊界](../wiki/images/threat-model-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart TB
     subgraph untrusted["不可信區域（Untrusted）"]
@@ -68,6 +63,11 @@ flowchart TB
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：信任邊界——分為不可信區域（網際網路、外部 Fork 與 PR）、受信任第三方控制平面（GitHub/Spacelift/Doppler/Twingate/DigitalOcean）、供應鏈（鎖定 Actions/CLI/套件庫）與操作者掌控區域（筆電與 Connector Droplets），並標出 B1、B3、B7、B8 四條關鍵邊界](../wiki/images/threat-model-diagram-1.png)
 
 </details>
 

@@ -12,11 +12,6 @@
 
 **虛擬機（Virtual Machine, VM）**擁有自己一整套完整的作業系統，由 Hypervisor 開機啟動。**容器（Container）**則不是：它本質上就是跑在宿主機 Linux 核心（kernel）上的一個普通程序（process），只是被加上隔離層，讓它以為自己有獨立的檔案系統、獨立的網路位址、獨立的程序清單，看不到外面的東西。因為沒有第二個核心、也不用開機，容器能在毫秒內啟動，且除了裡面跑的程式本身，幾乎不額外消耗資源。
 
-![圖示：容器不是小型虛擬機——單一台 Droplet 虛擬機上只有一個 Linux 核心與 Docker Engine，多個容器以隔離程序共用該核心](../wiki/images/containers-and-docker-basics-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart TB
     subgraph vm["單一台 Droplet（虛擬機）"]
@@ -35,6 +30,11 @@ flowchart TB
     classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：容器不是小型虛擬機——單一台 Droplet 虛擬機上只有一個 Linux 核心與 Docker Engine，多個容器以隔離程序共用該核心](../wiki/images/containers-and-docker-basics-diagram-1.png)
 
 </details>
 

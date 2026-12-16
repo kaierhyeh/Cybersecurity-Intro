@@ -21,11 +21,6 @@
 
 ## 依標籤疊加的兩道防火牆
 
-![圖示：依標籤疊加的兩道防火牆——基礎防火牆確保公網零入站與五條基本出站；Connector 防火牆疊加僅限同標籤互連的 TCP 22 與 Twingate 所需出站連接埠](../wiki/images/digitalocean-network-and-firewalls-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart TB
     internet["公開網際網路"]:::ext
@@ -48,6 +43,11 @@ flowchart TB
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：依標籤疊加的兩道防火牆——基礎防火牆確保公網零入站與五條基本出站；Connector 防火牆疊加僅限同標籤互連的 TCP 22 與 Twingate 所需出站連接埠](../wiki/images/digitalocean-network-and-firewalls-diagram-1.png)
 
 </details>
 

@@ -27,11 +27,6 @@
 
 ## 遠端存取 VPN 實際上做了什麼
 
-![圖示：遠端存取 VPN 架構——網路邊界的 VPN 閘道器在公網連接埠監聽，攻擊者可掃描或攻擊預驗證漏洞，而合法使用者驗證一次後就能取得通往整個私有子網的路由](../wiki/images/why-ztna-not-a-vpn-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     attacker["網際網路上的任何人"]:::ext
@@ -55,6 +50,11 @@ flowchart LR
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
 
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：遠端存取 VPN 架構——網路邊界的 VPN 閘道器在公網連接埠監聽，攻擊者可掃描或攻擊預驗證漏洞，而合法使用者驗證一次後就能取得通往整個私有子網的路由](../wiki/images/why-ztna-not-a-vpn-diagram-1.png)
+
 </details>
 
 這張圖裡的兩個特性，幾乎造就了後面所有的問題：
@@ -63,11 +63,6 @@ flowchart LR
 2. **驗證換來的是「網路可達性」，而不是「單一資源存取權」。** 通道建立後，裝置就身處「內部」；它能碰到什麼取決於路由表和內網主機間還有多少防火牆——而在多數網路裡，內網防火牆往往比大家以為的還少。
 
 ## ZTNA 改採什麼做法？
-
-![圖示：ZTNA 架構——Connector 僅主動出站連線至 Controller、不對公網監聽；使用者向 Controller 取得簽章 ACL 後，建立僅針對單一資源與單一連接埠的 TLS 通道](../wiki/images/why-ztna-not-a-vpn-diagram-2.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
 
 ```mermaid
 flowchart LR
@@ -91,6 +86,11 @@ flowchart LR
     classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：ZTNA 架構——Connector 僅主動出站連線至 Controller、不對公網監聽；使用者向 Controller 取得簽章 ACL 後，建立僅針對單一資源與單一連接埠的 TLS 通道](../wiki/images/why-ztna-not-a-vpn-diagram-2.png)
 
 </details>
 
@@ -174,11 +174,6 @@ Twingate（以及 Spacelift 與 Doppler）的免費與付費方案限制在 [doc
 
 我以前幾乎什麼事都掛 VPN，後來把每個用途重新拆解後變成這樣：
 
-![圖示：依真實目的選擇工具——連自家服務選 ZTNA、公共 Wi-Fi 靠 HTTPS 與加密 DNS、躲 ISP 只是把信任從 ISP 轉給 VPN 公司、跨區看串流選商業 VPN、站台互連選 Site-to-site WireGuard/IPsec](../wiki/images/why-ztna-not-a-vpn-diagram-3.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart TD
     q{"你真正想達成的<br/>是什麼目的？"}:::you
@@ -198,6 +193,11 @@ flowchart TD
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：依真實目的選擇工具——連自家服務選 ZTNA、公共 Wi-Fi 靠 HTTPS 與加密 DNS、躲 ISP 只是把信任從 ISP 轉給 VPN 公司、跨區看串流選商業 VPN、站台互連選 Site-to-site WireGuard/IPsec](../wiki/images/why-ztna-not-a-vpn-diagram-3.png)
 
 </details>
 

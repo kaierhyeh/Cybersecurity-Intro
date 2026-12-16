@@ -6,11 +6,6 @@
 
 整套環境以「一次一個階段」的方式成長。每個階段在花掉任何一毛錢之前，都必須先有設計文件、成本核准與操作指南。當前階段的月預算上限為 **\$30**；每個階段在 `docs/stages/approved.json` 中皆記有獨立上限、理由與決定日期，後續階段只有在明確審查下才會調高上限（見下方[各階段費用表](#各階段費用表)）。
 
-![圖示：專案演進藍圖——Stage 0 基礎建設（$0，已建置）→ Stage 1 存取層雙 Twingate connectors（$12，已建置）→ Stage 2 日誌回傳地端 SIEM（進行中，未套用）→ Stage 3 工作負載主機與 Spaces/Functions（預估 $17，規劃中）→ Stage 4 地端 Grafana（規劃中）](../wiki/images/roadmap-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     s0["Stage 0<br/>基礎建設（Foundation）<br/>$0<br/>已建置（BUILT）"]:::done
@@ -24,6 +19,11 @@ flowchart LR
     classDef wip fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
     classDef plan fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：專案演進藍圖——Stage 0 基礎建設（$0，已建置）→ Stage 1 存取層雙 Twingate connectors（$12，已建置）→ Stage 2 日誌回傳地端 SIEM（進行中，未套用）→ Stage 3 工作負載主機與 Spaces/Functions（預估 $17，規劃中）→ Stage 4 地端 Grafana（規劃中）](../wiki/images/roadmap-diagram-1.png)
 
 </details>
 

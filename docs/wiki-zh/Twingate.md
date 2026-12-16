@@ -20,11 +20,6 @@ Twingate 是本專案連進任何 Droplet 的唯一通道。這頁介紹它的�
 
 ## `stacks/10-access` 實際建出什麼
 
-![圖示：stacks/10-access 的 Twingate 與 DigitalOcean 元件關聯——一個 Remote network、一個 admins 群組、兩個單機 TCP 22 SSH 資源、兩組 Connector 與 Token 對應至兩台錯開維護時段的 Droplet 與防火牆](../wiki/images/twingate-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart TB
     subgraph tg["Twingate（以程式碼管理）"]
@@ -53,6 +48,11 @@ flowchart TB
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
     classDef secret fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：stacks/10-access 的 Twingate 與 DigitalOcean 元件關聯——一個 Remote network、一個 admins 群組、兩個單機 TCP 22 SSH 資源、兩組 Connector 與 Token 對應至兩台錯開維護時段的 Droplet 與防火牆](../wiki/images/twingate-diagram-1.png)
 
 </details>
 

@@ -58,11 +58,6 @@ resource "digitalocean_vpc" "this" {
 
 **Plan 是整個工作流程中最重要的產物。** 這是人類在災難發生前攔住「等等，為什麼改一行註解就要把 Droplet 銷毀重建？」的關鍵關卡。本專案每次 apply 之前，都必須由人工在 Spacelift 上審閱 plan；[Terraform 參考手冊](../wiki/Terraform-Reference.md)（英文）的結尾也附了一份審閱 plan 的檢查清單。
 
-![圖示：Plan 與 Apply 流程——.tf 檔案、State 檔案與 Provider API 匯入 Plan，經人工審閱確認後執行 Apply 並更新 API 與 State](../wiki/images/what-is-infrastructure-as-code-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     files["你的 .tf 檔案<br/>(應該存在什麼)"]:::you
@@ -83,6 +78,11 @@ flowchart LR
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：Plan 與 Apply 流程——.tf 檔案、State 檔案與 Provider API 匯入 Plan，經人工審閱確認後執行 Apply 並更新 API 與 State](../wiki/images/what-is-infrastructure-as-code-diagram-1.png)
 
 </details>
 

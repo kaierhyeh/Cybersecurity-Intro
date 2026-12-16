@@ -22,11 +22,6 @@
 
 一個 **Pull Request（簡稱 PR）** 的意思是：「我在這條分支上做了這些修改，請審查並合併進 `main`。」它會顯示精確的差異（**Diff**：紅色加負號代表刪除的行、綠色加正號代表新增的行），讓審查者能針對特定幾行留言，同時觸發自動化檢查。
 
-![圖示：Pull Request 流程——在分支改檔、開 PR、CI 機器人跑檢查、全部綠燈後人工審查並合併到 main，若有改到 stack/module/Spacelift 則由 Spacelift 規劃並等人工確認套用](../wiki/images/git-github-and-pull-requests-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     idea["在分支上修改檔案"]:::you
@@ -48,6 +43,11 @@ flowchart LR
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：Pull Request 流程——在分支改檔、開 PR、CI 機器人跑檢查、全部綠燈後人工審查並合併到 main，若有改到 stack/module/Spacelift 則由 Spacelift 規劃並等人工確認套用](../wiki/images/git-github-and-pull-requests-diagram-1.png)
 
 </details>
 

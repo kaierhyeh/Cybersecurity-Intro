@@ -9,11 +9,6 @@
 
 ## 誰持有什麼
 
-![圖示：機密流向——Doppler 的 clouds-against-humanity/prd 存放真實 Token 與識別資訊；Spacelift context cah-doppler 僅持有一把唯讀 DOPPLER_TOKEN；cah-00-foundation 只請求 DIGITALOCEAN_TOKEN，cah-10-access 請求全部所需項目](../wiki/images/doppler-and-secrets-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     subgraph doppler["Doppler：clouds-against-humanity / prd"]
@@ -40,6 +35,11 @@ flowchart LR
     classDef warn fill:#2a2410,stroke:#facc15,color:#fef9c3
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：機密流向——Doppler 的 clouds-against-humanity/prd 存放真實 Token 與識別資訊；Spacelift context cah-doppler 僅持有一把唯讀 DOPPLER_TOKEN；cah-00-foundation 只請求 DIGITALOCEAN_TOKEN，cah-10-access 請求全部所需項目](../wiki/images/doppler-and-secrets-diagram-1.png)
 
 </details>
 

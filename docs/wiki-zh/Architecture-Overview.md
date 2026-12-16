@@ -13,11 +13,6 @@
 
 ## 一張圖看懂全貌
 
-![圖示：整體架構全貌——包含操作者端、控制平面（GitHub/CI/Spacelift/Doppler）、Provider APIs 與資料平面（Twingate 與 DigitalOcean VPC）](../wiki/images/architecture-overview-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart TB
     subgraph operator["操作者端（Operator side）"]
@@ -70,6 +65,11 @@ flowchart TB
     classDef secret fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
 
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：整體架構全貌——包含操作者端、控制平面（GitHub/CI/Spacelift/Doppler）、Provider APIs 與資料平面（Twingate 與 DigitalOcean VPC）](../wiki/images/architecture-overview-diagram-1.png)
+
 </details>
 
 顏色提示（僅輔助視覺，文字標籤才是重點）：綠色是你、紫色是託管控制服務、藍色是 DigitalOcean、琥珀色存放機密、紅色是不可信的外部網路。
@@ -90,11 +90,6 @@ flowchart TB
 
 ### 路徑 1：基礎設施的變更流程
 
-![圖示：基礎設施變更路徑——PR 經 CI 檢查、合併到 main、Spacelift tracked run 從 Doppler 抓機密後執行 tofu plan，經人工確認才執行 tofu apply](../wiki/images/architecture-overview-diagram-2.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     pr["Pull Request"]:::you --> ci["CI green？<br/>測試、成本閘道、掃描器"]:::ctrl
@@ -114,16 +109,16 @@ flowchart LR
     classDef secret fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
 
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：基礎設施變更路徑——PR 經 CI 檢查、合併到 main、Spacelift tracked run 從 Doppler 抓機密後執行 tofu plan，經人工確認才執行 tofu apply](../wiki/images/architecture-overview-diagram-2.png)
+
 </details>
 
 完整細節見 [Spacelift](Spacelift.md)。
 
 ### 路徑 2：SSH 連線到一台 Droplet
-
-![循序圖：SSH 連線路徑——Twingate client 向 controller 登入並取得簽章 ACL，與 connector a 建立憑證鎖定 TLS 通道，再於 VPC 內部經 TCP 22 連到 connector b](../wiki/images/architecture-overview-diagram-3.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
 
 ```mermaid
 sequenceDiagram
@@ -142,16 +137,16 @@ sequenceDiagram
     B-->>C: 回應 SSH banner，以 cah-admin 進行金鑰驗證
 ```
 
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![循序圖：SSH 連線路徑——Twingate client 向 controller 登入並取得簽章 ACL，與 connector a 建立憑證鎖定 TLS 通道，再於 VPC 內部經 TCP 22 連到 connector b](../wiki/images/architecture-overview-diagram-3.png)
+
 </details>
 
 Twingate 可能會把連線交給任意一台 connector 轉送，這也是為什麼 `connector a` 必須被允許連到 `connector b` 的 22 埠。這個細節曾耗掉一次除錯，完整經過記錄在 [踩坑與經驗教訓](Lessons-Learned.md)。
 
 ### 路徑 3：機密如何送到執行環境
-
-![圖示：機密注入路徑——Doppler prd 存放真實機密，透過 Spacelift context cah-doppler 的唯讀 Token 與 doppler-env.sh 鉤子，僅在 main 的 tracked/destroy run 注入並遮罩](../wiki/images/architecture-overview-diagram-4.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
 
 ```mermaid
 flowchart TB
@@ -168,6 +163,11 @@ flowchart TB
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
     classDef secret fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：機密注入路徑——Doppler prd 存放真實機密，透過 Spacelift context cah-doppler 的唯讀 Token 與 doppler-env.sh 鉤子，僅在 main 的 tracked/destroy run 注入並遮罩](../wiki/images/architecture-overview-diagram-4.png)
 
 </details>
 

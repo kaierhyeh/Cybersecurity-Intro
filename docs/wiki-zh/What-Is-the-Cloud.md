@@ -22,11 +22,6 @@
 
 一台實體伺服器上跑著一種叫做**虛擬機器監視器（Hypervisor）**的程式。它把實體硬體切分成多個區塊，並在每一塊裡面執行獨立的作業系統，每一塊就是一台虛擬機（VM）。虛擬機並不知道自己正和別人共用硬體；它看到的是一台完整的電腦，例如擁有 1 顆 CPU 與 1 GB 記憶體。這也是為什麼這裡最便宜的 Droplet 規格叫 `s-1vcpu-1gb`：1 顆虛擬 CPU、1 GB RAM。
 
-![圖示：更精確地看虛擬機——DigitalOcean 資料中心的一台實體伺服器、Hypervisor 與多台各自擁有作業系統的虛擬機](../wiki/images/what-is-the-cloud-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart TB
     subgraph phys["DigitalOcean 資料中心內的一台實體伺服器"]
@@ -44,6 +39,11 @@ flowchart TB
     classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：更精確地看虛擬機——DigitalOcean 資料中心的一台實體伺服器、Hypervisor 與多台各自擁有作業系統的虛擬機](../wiki/images/what-is-the-cloud-diagram-1.png)
 
 </details>
 

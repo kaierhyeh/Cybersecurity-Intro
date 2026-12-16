@@ -11,11 +11,6 @@
 
 ## 首次開機的執行順序
 
-![圖示：首次開機強化流程——依序為身分與設定檔寫入、套件更新與 sysctl/sshd/chrony 套用、以及含金鑰指紋驗證與最多 10 次重試機制的 Twingate 安裝](../wiki/images/droplet-hardening-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 35, "padding": 8}}}%%
 flowchart TD
@@ -53,6 +48,11 @@ flowchart TD
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：首次開機強化流程——依序為身分與設定檔寫入、套件更新與 sysctl/sshd/chrony 套用、以及含金鑰指紋驗證與最多 10 次重試機制的 Twingate 安裝](../wiki/images/droplet-hardening-diagram-1.png)
 
 </details>
 

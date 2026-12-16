@@ -16,11 +16,6 @@ CI 鎖定使用 OpenTofu `1.12.6`；在本機只要 `1.8` 或更新版本即可�
 
 ## 模組（Modules）與堆疊（Stacks）的差別
 
-![圖示：Modules 與 Stacks 的關係——modules/ 是可重複使用的積木（vpc、firewall、twingate-connector、twingate-bootstrap），由 stacks/（00-foundation 與 10-access）呼叫並交由 Spacelift 套用，00-foundation 透過 outputs 傳遞資料給 10-access](../wiki/images/opentofu-stacks-and-modules-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     subgraph modules["modules/（可重用積木，絕不單獨套用）"]
@@ -42,6 +37,11 @@ flowchart LR
     classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
     classDef cloud fill:#0f2a3d,stroke:#38bdf8,color:#e0f2fe
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：Modules 與 Stacks 的關係——modules/ 是可重複使用的積木（vpc、firewall、twingate-connector、twingate-bootstrap），由 stacks/（00-foundation 與 10-access）呼叫並交由 Spacelift 套用，00-foundation 透過 outputs 傳遞資料給 10-access](../wiki/images/opentofu-stacks-and-modules-diagram-1.png)
 
 </details>
 

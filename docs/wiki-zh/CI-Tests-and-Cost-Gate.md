@@ -9,11 +9,6 @@
 
 ## 每次 PR 都會跑哪些檢查？
 
-![圖示：CI 流程——Push 或 PR 觸發三個來自 git-your-ship-together 且以 commit 鎖定的共用工作流（tofu-ci、python-ci、security），全部通過才讓唯一的閘道工作 CI green 亮綠燈](../wiki/images/ci-tests-and-cost-gate-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 flowchart LR
     pr["Push 或 Pull Request"]:::you
@@ -31,6 +26,11 @@ flowchart LR
     classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：CI 流程——Push 或 PR 觸發三個來自 git-your-ship-together 且以 commit 鎖定的共用工作流（tofu-ci、python-ci、security），全部通過才讓唯一的閘道工作 CI green 亮綠燈](../wiki/images/ci-tests-and-cost-gate-diagram-1.png)
 
 </details>
 
@@ -64,11 +64,6 @@ flowchart LR
 
 每月預算上限（當前階段 \$30）一不小心就會爆掉：選錯 Droplet 規格、多加一個託管資料庫或負載平衡器都可能超標。成本閘道把帳單變成自動審查的硬關卡。
 
-![圖示：成本閘道檢查流程——讀取 stacks/ 下所有 cost.json、查價目表、掃描所有 .tf/.tofu 資源與模組區塊，依序執行 5 項檢查，任一不符即讓建置失敗](../wiki/images/ci-tests-and-cost-gate-diagram-2.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 40, "padding": 8}}}%%
 flowchart TD
@@ -76,7 +71,7 @@ flowchart TD
         direction LR
         start["scripts/cost_check.py"]:::ctrl
         read["讀取 stacks/ 下所有 cost.json<br/>（各雲基礎 stacks 與透過<br/>instance_of 建立的站台實例）"]:::ctrl
-        price["依 docs/cost-prices.json 與<br/>docs/cost-prices/<cloud>.json 計價"]:::ctrl
+        price["依 docs/cost-prices.json 與<br/>docs/cost-prices/{cloud}.json 計價"]:::ctrl
         scan["掃描每個 .tf 與 .tofu 檔中的<br/>resource 類型與 module 區塊"]:::ctrl
         start --> read --> price --> scan
     end
@@ -111,6 +106,11 @@ flowchart TD
     classDef ctrl fill:#1e1b3a,stroke:#a78bfa,color:#ede9fe
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：成本閘道檢查流程——讀取 stacks/ 下所有 cost.json、查價目表、掃描所有 .tf/.tofu 資源與模組區塊，依序執行 5 項檢查，任一不符即讓建置失敗](../wiki/images/ci-tests-and-cost-gate-diagram-2.png)
 
 </details>
 

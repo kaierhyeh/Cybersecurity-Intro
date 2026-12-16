@@ -9,11 +9,6 @@ Spacelift 是 `tofu plan` 與 `tofu apply` 真正執行的地方。它負責保�
 
 ## 一次執行的完整生命週期
 
-![圖示：Spacelift 執行生命週期——PR 階段由 GitHub Actions 跑模擬測試且不觸發 Spacelift；合併至 main 後若觸及該 stack 相關目錄則啟動 tracked run、從 Doppler 抓取機密執行 plan，因關閉 autodeploy 須經人工確認後才再次抓取機密並執行 apply](../wiki/images/spacelift-diagram-1.png)
-
-<details>
-<summary>圖表原始碼（Mermaid）</summary>
-
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 25, "rankSpacing": 40, "padding": 8}}}%%
 flowchart TD
@@ -62,6 +57,11 @@ flowchart TD
     classDef secret fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
     classDef warn fill:#3a2a0f,stroke:#fbbf24,color:#fef3c7
 ```
+
+<details>
+<summary>原版英文圖示（PNG）</summary>
+
+![圖示：Spacelift 執行生命週期——PR 階段由 GitHub Actions 跑模擬測試且不觸發 Spacelift；合併至 main 後若觸及該 stack 相關目錄則啟動 tracked run、從 Doppler 抓取機密執行 plan，因關閉 autodeploy 須經人工確認後才再次抓取機密並執行 apply](../wiki/images/spacelift-diagram-1.png)
 
 </details>
 
